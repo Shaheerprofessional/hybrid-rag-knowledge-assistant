@@ -1,0 +1,5 @@
+.venv/
+.env
+data/chroma_db/
+data/bm25_chunks.pkl
+__pycache__/

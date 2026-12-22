@@ -1,0 +1,14 @@
+pymupdf
+langchain-text-splitters
+sentence-transformers
+chromadb
+rank-bm25
+google-genai
+python-dotenv
+fastapi
+uvicorn
+pydantic
+ragas
+datasets
+pytest
+ollama
